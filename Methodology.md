@@ -4,6 +4,8 @@ First of all, the example network and algorithm as given in
 \"tutorialspoint.dev [@tutorialspoint]\" tried to be implemented in FHE
 scheme for the project.
 
+![graphhh](https://user-images.githubusercontent.com/35777786/174700770-46a58f85-d623-4eda-bcbe-f3bf6021efb6.png)
+
 After many tries, it was concluded that an algorithm that calculates
 longest path on a given cyclic network graph with only simple arithmetic
 operations and vectors were not easy enough to be implemented in EVA in
@@ -23,8 +25,8 @@ def generateGraph(n):
     return ws
 ```
 
-![Network type used for the project
-(n=9)](graph_1655749433.477875){#fig:project_network width="12cm"}
+![graph_1655749433 477875](https://user-images.githubusercontent.com/35777786/174700679-53c58da7-e924-49df-8e48-2f36a504ad25.png)
+
 
 \
 Then this graph is converted to a python dictionary with the key format
@@ -92,12 +94,9 @@ def pathsumprogram(path,nodecount,start_node_index):
 ```
 
 To visualize an example, lets say the starting node is 2. In Figure
-[5](#fig:project_network_path){reference-type="ref"
-reference="fig:project_network_path"} it can be seen the function's path
-while doing summation.
+[5]
 
-![Summation flow](graph_1655749433_path.jpg){#fig:project_network_path
-width="12cm"}
+![graph_1655749433_path](https://user-images.githubusercontent.com/35777786/174700734-f219282f-3d14-4aa5-b1fc-ee71a197beb1.jpg)
 
 After the results are decrypted by the client, client-side can see if
 either path length is longer than the given length k or not.
